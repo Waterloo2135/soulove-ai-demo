@@ -1,0 +1,35 @@
+/* One auth design across the host and the embedded drama player. */
+.host-auth-mask { position:absolute; inset:0; z-index:75; display:flex; align-items:flex-end; background:rgba(0,0,0,.65); backdrop-filter:blur(8px); }
+.host-auth-dialog { position:relative; width:100%; max-height:100%; overflow-y:auto; background:#1e2020; border-radius:16px 16px 0 0; color:#e2e2e2; scrollbar-width:none; }
+.host-auth-close { position:absolute; right:16px; top:16px; z-index:2; width:32px; height:32px; border:0; border-radius:50%; background:#292b2b; color:#e2e2e2; display:grid; place-items:center; cursor:pointer; }
+.soulove-auth.soulove-auth { padding:32px 22px 24px; box-sizing:border-box; color:#e2e2e2; background:#1e2020; font:14px/1.5 'Hanken Grotesk',Arial,sans-serif; }
+.soulove-auth.soulove-auth h2 { margin:0 30px 18px 0; color:#e2e2e2; font:800 26px/1.2 'Hanken Grotesk',Arial,sans-serif; letter-spacing:-.4px; }
+.soulove-auth.soulove-auth .auth-description { color:#b7b5b4; font-size:13px; line-height:1.55; margin:0 0 23px; }
+.soulove-auth.soulove-auth .auth-description strong { overflow-wrap:anywhere; }
+.soulove-auth.soulove-auth button { font-family:inherit; cursor:pointer; }
+.soulove-auth.soulove-auth .google-signin { width:100%; min-height:48px; padding:10px 14px; border:1px solid #ffffff2b; background:#f5f2f4; color:#261f26; border-radius:10px; display:flex; gap:11px; align-items:center; justify-content:center; font-size:13px; font-weight:600; }
+.soulove-auth.soulove-auth .google-mark { width:21px; height:21px; stroke:none; fill:none; flex:none; }
+.soulove-auth.soulove-auth .google-mark path { stroke:none; }
+.soulove-auth.soulove-auth .auth-divider { display:flex; align-items:center; gap:12px; margin:23px 0; color:#b7b5b4; font-size:10px; }
+.soulove-auth.soulove-auth .auth-divider::before,.soulove-auth.soulove-auth .auth-divider::after { content:''; height:1px; flex:1; background:#ffffff14; }
+.soulove-auth.soulove-auth form { margin:0; }
+.soulove-auth.soulove-auth .form-field { display:flex; flex-direction:column; gap:9px; color:#b7b5b4; font-size:12px; margin:0 0 14px; }
+.soulove-auth.soulove-auth input { box-sizing:border-box; width:100%; min-height:48px; border:1px solid #333535; background:#121414; border-radius:9px; color:#e2e2e2; padding:12px; font:13px/1.5 'Hanken Grotesk',Arial,sans-serif; }
+.soulove-auth.soulove-auth input::placeholder { color:#828484; }
+.soulove-auth.soulove-auth .form-error { color:#ff8b84; font-size:11px; line-height:1.5; margin:0 0 12px; }
+.soulove-auth.soulove-auth .form-error:empty { display:none; }
+.soulove-auth.soulove-auth .auth-submit { display:flex; justify-content:center; align-items:center; width:100%; min-height:48px; padding:12px 16px; margin:0; border:0; border-radius:999px; background:#eb5c20; color:#fff; font-size:14px; font-weight:800; line-height:1.4; box-shadow:none; }
+.soulove-auth.soulove-auth button:disabled { opacity:.5; cursor:default; }
+.soulove-auth.soulove-auth .auth-terms { color:#b7b5b4; font-size:10px; line-height:1.7; margin:20px 0 0; text-align:left; }
+.soulove-auth.soulove-auth .auth-terms a { color:#ffb59b; text-decoration:underline; }
+.soulove-auth.soulove-auth .auth-code-actions { display:flex; justify-content:space-between; gap:12px; margin:15px 0; }
+.soulove-auth.soulove-auth .text-btn { min-height:32px; background:none; border:0; color:#ffb59b; padding:4px 0; font-size:12px; }
+.soulove-auth.soulove-auth .verification-code { font-size:23px; letter-spacing:.22em; text-align:center; }
+.soulove-auth.soulove-auth .auth-expiry { color:#b7b5b4; font-size:11px; margin:0; }
+.soulove-auth.soulove-auth .auth-preview-note { font-size:10px; color:#b7b5b4; background:#121414; border:1px solid #333535; padding:9px 11px; border-radius:7px; line-height:1.6; margin:16px 0 0; }
+.soulove-auth.soulove-auth .google-preview-account { width:100%; display:flex; align-items:center; gap:12px; padding:16px 12px; border:1px solid #333535; border-radius:10px; background:#121414; text-align:left; color:#e2e2e2; }
+.soulove-auth.soulove-auth .google-preview-account>span { flex:1; }
+.soulove-auth.soulove-auth .google-preview-account strong { display:block; font-size:13px; }
+.soulove-auth.soulove-auth .google-preview-account small { display:block; margin-top:4px; font-size:11px; color:#b7b5b4; }
+.soulove-auth.soulove-auth .google-preview-account+.text-btn { margin-top:18px; }
+.host-auth-dialog :focus-visible,.soulove-auth.soulove-auth :focus-visible { outline:2px solid #eb5c20; outline-offset:3px; }

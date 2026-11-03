@@ -1,0 +1,35 @@
+/* Shared primary action tokens. Age declaration retains its approved styling. */
+:root {
+ --action-primary-color:#eb5c20;
+ --action-primary-text:#fff;
+ --action-primary-size:14px;
+ --action-primary-weight:800;
+ --action-primary-radius:999px;
+}
+.soulove-primary,
+.primary-button,
+.welcome-bonus-start,
+.discovery-login,
+.discovery-watch,
+.soulove-auth.soulove-auth .auth-submit,
+.drama-feature .cta:not(.secondary),
+.drama-feature .drama-primary,
+.drama-feature .player-lock-primary,
+.drama-feature .sd-gems-confirm,
+.drama-feature .sd-keep-stay,
+.drama-feature .rx-generate,
+.drama-feature .rx-empty-cta,
+.drama-feature .rx-ideas-create,
+.drama-feature .rx-idea-use,
+.soulove-player-app .btn:not(.secondary):not(.ghost),
+.soulove-player-app .recharge-purchase>.btn,
+#layer .sheet .vip-primary,
+#layer .sheet .auth-submit {
+ background:var(--action-primary-color)!important;
+ color:var(--action-primary-text)!important;
+ font-family:'Hanken Grotesk',Arial,sans-serif!important;
+ font-size:var(--action-primary-size)!important;
+ font-weight:var(--action-primary-weight)!important;
+ border-radius:var(--action-primary-radius)!important;
+ line-height:1.4!important;
+}

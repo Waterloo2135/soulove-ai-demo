@@ -1,0 +1,112 @@
+@import url('/soulove-ai-demo/drama-player/fonts.css');
+/* Layout/interaction follow the reviewed demo; visual tokens follow the Soulove host. */
+:root,body { color-scheme:dark; --bg:#121414; --panel:#1e2020; --panel2:#292b2b; --text:#e2e2e2; --muted:#b7b5b4; --accent:#eb5c20; --gold:#ffb59b; --line:#333535; }
+html, body { min-height:100%; margin:0; background:var(--bg); font-family:'Hanken Grotesk',Arial,sans-serif; }
+#review,.bottom-nav,.site-header:not(.secondary-header):not(.recharge-header):not(.account-header) { display:none!important; }
+.device-wrapper,.device { margin:0!important; padding:0!important; max-width:none!important; width:100%!important; }
+.watch-page { display:block; max-width:none; margin:0; padding:0; }
+.watch-sidebar { display:none; }
+.watching .player { width:100%; height:100dvh; min-height:0; border-radius:0; background:var(--bg); }
+.overlay { inset:0; padding:0; background:rgba(0,0,0,.65); }
+.sheet { max-width:100%; background:var(--panel); border-color:var(--line); border-radius:16px 16px 0 0; }
+.sheet.drama-paywall { height:100dvh; max-height:100dvh; border-radius:0; }
+.vip-video-stage { background:var(--bg); }
+.vip-film-shade { background:linear-gradient(180deg,rgba(18,20,20,.04) 13%,rgba(18,20,20,.28) 36%,rgba(18,20,20,.94) 61%,#121414 78%); }
+.btn,.btn.gold,.vip-offer .vip-primary,.vip-benefits-body .vip-primary { background:var(--accent); color:#fff; font-weight:750; border-radius:999px; }
+.btn.secondary { background:var(--panel2); color:var(--text); border:1px solid var(--line); }
+.btn.ghost { background:transparent; color:var(--muted); }
+.vip-offer h2,.vip-benefits-body h2,.passwordless-auth h2,.player-title,.sheet h2,.sheet h3 { font-family:'Hanken Grotesk',Arial,sans-serif; }
+.vip-plan-choice.vip-period-card { background:rgba(30,32,32,.9); border-color:var(--line); }
+.vip-period-card.selected { background:rgba(235,92,32,.18); border-color:var(--accent); box-shadow:inset 0 0 0 1px rgba(235,92,32,.4); }
+.vip-period-card .vip-discount,.vip-period-card.selected .vip-discount { background:var(--accent); color:#fff; }
+.vip-period-card .vip-card-name { color:var(--text); }
+.vip-period-card .vip-card-price>span,.vip-period-card.selected .vip-card-price>span,.vip-period-card .vip-card-original,.vip-period-card.selected .vip-card-original,.vip-card-original>span { color:var(--muted); }
+.vip-primary-benefit.featured { border-color:rgba(235,92,32,.35); background:rgba(235,92,32,.08); }
+.vip-primary-benefit strong,.vip-primary-benefit>svg,.vip-selected-benefits li svg { color:var(--gold); }
+.vip-primary-benefit p,.vip-selected-benefits li,.vip-offer>p,.vip-offer .vip-renewal,.vip-benefits-body .vip-renewal { color:var(--muted)!important; }
+.vip-carousel-navigation>button { color:var(--gold); }
+.player-like.liked .heart-glyph { color:var(--accent); }
+.player-bottom-episodes,.player-access.is-vip,.player-access.is-free { color:var(--text); }
+.player-access.is-vip { background:rgba(235,92,32,.25); color:var(--gold); }
+.progress { accent-color:var(--accent); }
+.ep.current,.ep.available.current { background:var(--accent); color:#fff; border-color:var(--accent); }
+.ep.available { border-color:var(--line); color:var(--text); }
+.ep.locked { background:var(--panel2); color:var(--muted); border-color:var(--line); }
+.choice.selected,.upgrade-tile,.annual-benefit-entry { border-color:rgba(235,92,32,.5); background:rgba(235,92,32,.08); }
+.choice strong,.upgrade-tile b,.upgrade-tile small,.annual-benefit-entry,.unlock-primary svg { color:var(--gold); }
+.passwordless-auth .auth-description,.passwordless-auth .form-field,.auth-divider,.auth-preview-note,.auth-terms,.passwordless-auth .auth-terms,.google-preview-account small { color:var(--muted); }
+.passwordless-auth input { border-color:var(--line); background:var(--bg); color:var(--text); }
+.passwordless-auth .auth-terms a,.text-btn { color:var(--gold); }
+.auth-preview-note { background:var(--bg); border-color:var(--line); }
+.secondary-header { height:64px; min-height:64px; padding-block:0; background:var(--bg); }
+@media(max-width:767px) { .overlay { inset:0; } .watching .player { height:100dvh; min-height:0; } }
+
+#layer .sheet,#layer .sheet-body { background:var(--panel); color:var(--text); }
+#layer .drama-paywall { background:var(--bg); }
+#layer .episode-grid .ep { border-color:var(--line); }
+#layer .episode-grid .ep.locked { background:var(--panel2); color:var(--muted); }
+#layer .episode-grid .ep.current { background:var(--accent); border-color:var(--accent); color:#fff; }
+#layer .episode-grid .ep.available { background:var(--bg); color:var(--text); }
+#layer .episode-grid .ep.available.current { background:var(--accent); color:#fff; }
+
+#layer .sheet .btn:not(.ghost):not(.secondary) { background:var(--accent); color:#fff; }
+#layer .sheet .btn.ghost { background:transparent; color:var(--muted); }
+#seek::-webkit-slider-thumb { background:var(--accent); }
+#seek::-moz-range-thumb { background:var(--accent); }
+#layer .sheet .choice.selected { border-color:var(--accent); background:rgba(235,92,32,.12); }
+#layer .sheet .upgrade-tile,#layer .sheet .annual-benefit-entry { background:rgba(235,92,32,.08); border-color:rgba(235,92,32,.4); }
+#layer .sheet .upgrade-tile strong,#layer .sheet .annual-benefit-entry { color:var(--gold); }
+
+.serif { font-family:"Hanken Grotesk",Arial,sans-serif; font-weight:800; letter-spacing:-.5px; }
+
+#layer .sheet .vip-primary { color:#fff!important; }
+#layer .episode-signin-hint,#layer .auth-legal,#layer .benefits-later { color:var(--muted)!important; }
+
+.site-header.secondary-header,.site-header.recharge-header,.site-header.account-header { top:0; min-height:64px; height:64px; padding-block:0; background:var(--bg); color:var(--text); }
+.recharge-header .recharge-history { color:var(--gold); }
+.recharge-balance { background:var(--panel); border-color:var(--line); }
+.recharge-balance>span,.recharge-guest-note,.recharge-products>p,.gem-pack-unit,.gems-usage,.recharge-purchase>p,.recharge-purchase>a { color:var(--muted); }
+.recharge-balance svg { stroke:var(--gold); fill:rgba(235,92,32,.15); }
+.gems-pack-grid .gem-pack { background:var(--panel); border-color:var(--line); }
+.gems-pack-grid .gem-pack.selected { background:rgba(235,92,32,.12); border-color:var(--accent); box-shadow:0 0 0 1px var(--accent); }
+.gem-pack-art>svg,.gem-pack-art i svg,.gem-pack-art b svg { stroke:var(--gold); fill:rgba(235,92,32,.18); filter:drop-shadow(0 3px 8px rgba(235,92,32,.15)); }
+.gem-pack-badge,.gem-pack-check { background:var(--accent); color:#fff; }
+.recharge-purchase { background:var(--bg); border-top-color:var(--line); box-shadow:0 -10px 25px rgba(0,0,0,.25); }
+.recharge-summary { color:var(--text); }
+.recharge-purchase>.btn { background:var(--accent); color:#fff; font-weight:750; }
+.plan-card.selected,.pack.selected { background:rgba(235,92,32,.12); box-shadow:inset 0 0 0 1.5px var(--accent); }
+.send { color:#fff; }
+
+.watching .player { touch-action:pan-x; }
+
+#layer .passwordless-auth input { background:var(--bg); color:var(--text); border-color:var(--line); }
+#layer .sheet-close { background:var(--panel2); color:var(--text); }
+
+/* A larger story summary, with its own scrollable episode area for long series. */
+#layer .sheet-episodes { display:flex; flex-direction:column; max-height:min(88dvh,760px); overflow:hidden; }
+#layer .episode-sheet-body { display:flex; flex-direction:column; min-height:0; max-height:min(88dvh,760px); overflow:hidden; padding:24px 16px 16px; }
+#layer .episode-drama-summary { flex-shrink:0; grid-template-columns:104px minmax(0,1fr); gap:16px; }
+#layer .episode-drama-cover { width:104px; height:auto; aspect-ratio:3/4; border-radius:10px; }
+#layer .episode-drama-copy h2 { font-family:'Hanken Grotesk',Arial,sans-serif; }
+#layer .episode-list-label,#layer .episode-signin-hint,#layer .sheet-handle { flex-shrink:0; }
+#layer .episode-scroll { min-height:0; flex:0 1 auto; max-height:min(44dvh,400px); overflow-y:auto; overscroll-behavior-y:contain; touch-action:pan-y; scrollbar-width:thin; scrollbar-color:var(--line) transparent; -webkit-overflow-scrolling:touch; padding:0 2px 3px; }
+#layer .episode-scroll .episode-grid { margin:0 0 4px; max-height:none; overflow:visible; }
+.lucide-coins { stroke:currentColor; fill:none; }
+@media(max-width:360px) {
+ #layer .episode-drama-summary { grid-template-columns:96px minmax(0,1fr); gap:12px; }
+ #layer .episode-drama-cover { width:96px; }
+}
+
+/* Sixteen episodes per range, with one horizontally scrollable range selector. */
+#layer .episode-range-tabs { display:flex; flex-shrink:0; gap:8px; overflow-x:auto; scrollbar-width:none; overscroll-behavior-x:contain; margin:0 0 12px; padding:2px 1px 5px; }
+#layer .episode-range-tab { flex:none; min-height:34px; padding:7px 12px; border:1px solid var(--line); border-radius:999px; background:var(--panel2); color:var(--muted); font-size:12px; font-weight:700; white-space:nowrap; }
+#layer .episode-range-tab.selected { border-color:var(--accent); color:var(--accent-2,#ffb59b); background:rgba(235,92,32,.12); }
+#layer .episode-range-tabs::-webkit-scrollbar { display:none; }
+#layer .episode-range-tab:focus-visible { outline:2px solid var(--accent); outline-offset:1px; }
+#layer .sheet-login { border-radius:16px 16px 0 0; max-height:100%; overflow-y:auto; scrollbar-width:none; }
+#layer .sheet-login .sheet-close { width:32px; height:32px; top:16px; right:16px; }
+
+/* Compact cycling speed control; the video surface also responds to play/pause taps. */
+.player .player-speed { display:inline-flex; align-items:center; justify-content:center; min-width:46px; min-height:28px; padding:4px 9px; border:1px solid rgba(255,255,255,.24); border-radius:999px; background:rgba(18,20,20,.65); color:#fff; font-size:11px; line-height:1; font-weight:700; font-variant-numeric:tabular-nums; }
+.player .player-speed:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+.player>#episode-video { cursor:pointer; }
