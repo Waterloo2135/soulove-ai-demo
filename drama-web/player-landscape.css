@@ -1,0 +1,85 @@
+/* 16:9 player, based on the reference's video / progress / story / episodes hierarchy.
+   All product colors come from the existing Soulove Drama tokens. */
+body.is-player.is-landscape-player{overflow:auto;background:var(--bg)}
+.player-page.landscape-page{display:block;position:relative;inset:auto;height:auto;min-height:100dvh;overflow:visible;background:var(--bg);color:var(--text)}
+.landscape-desktop-header{display:flex;align-items:center;justify-content:space-between;min-height:88px;gap:24px}
+.landscape-return{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted)}
+.landscape-return:hover{color:var(--text)}
+.landscape-content{display:grid;grid-template-columns:minmax(0,1fr) 340px;align-items:start;gap:32px;padding-bottom:40px}
+.landscape-viewing{min-width:0;position:sticky;top:24px}
+.landscape-stage.player-stage{width:100%;max-width:none;height:auto;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000}
+.landscape-stage video{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
+.landscape-stage-shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#0008,transparent 30%,transparent 70%,#0003)}
+.landscape-mobile-top{display:none}
+.player-controls.landscape-controls{position:static;padding:12px 0 0;background:none;color:var(--text)}
+.landscape-playback-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:5px}
+.landscape-playback-heading>div:first-child{display:flex;align-items:center;gap:8px}
+.landscape-playback-heading strong{font-size:14px;font-weight:700}
+.landscape-access{font-size:10px;line-height:1.5;letter-spacing:.03em;padding:3px 7px;border-radius:5px;color:var(--brand);background:var(--brand-soft)}
+.landscape-controls .player-control-row{margin:0}
+.landscape-controls .player-control-row>div{gap:5px}
+.landscape-controls .player-control-row .icon-button{width:32px;height:32px;color:var(--muted)}
+.landscape-controls .quality-button{font-size:11px;color:var(--muted);padding:6px}
+.landscape-progress{display:block;width:100%;height:20px;accent-color:var(--brand);margin:0;cursor:pointer}
+.landscape-time{display:flex;justify-content:space-between;font-size:10px;color:var(--muted);font-variant-numeric:tabular-nums}
+.landscape-details{min-width:0;padding:4px 0 0}
+.landscape-title-row{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.landscape-title-row h1{font-size:24px;line-height:1.25;letter-spacing:-.4px;font-weight:800}
+.landscape-title-row>span{flex-shrink:0;white-space:nowrap;margin-top:5px;font-size:11px;color:var(--muted)}
+.landscape-synopsis{font-size:13px;line-height:1.6;color:var(--muted);margin-top:12px}
+.landscape-episodes-heading{display:flex;align-items:center;justify-content:space-between;margin:26px 0 12px}
+.landscape-episodes-heading h2{font-size:16px;font-weight:750}
+.landscape-episodes-heading>span{font-size:12px;font-variant-numeric:tabular-nums;color:var(--brand)}
+.landscape-episodes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.landscape-episode{position:relative;min-width:0;min-height:46px;border-radius:8px;border:1px solid var(--border);background:var(--card);font-size:14px;font-weight:650;color:var(--text)}
+.landscape-episode:hover{border-color:var(--brand)}
+.landscape-episode.active{color:var(--brand);border-color:var(--brand);background:var(--brand-soft)}
+.landscape-episode.locked{color:var(--muted)}
+.landscape-episode>svg{position:absolute;right:5px;top:5px;width:11px;height:11px;color:var(--muted);opacity:.75}
+.episode-playing{position:absolute;left:4px;top:5px;color:var(--brand)}
+.episode-playing svg{width:10px;height:10px}
+
+@media(min-width:761px) and (max-width:1050px){.landscape-content{grid-template-columns:minmax(0,1fr) 300px;gap:24px}.landscape-title-row h1{font-size:22px}}
+@media(max-width:760px){
+  .landscape-desktop-header{display:none}
+  .landscape-content.wrap{display:flex;flex-direction:column;gap:0;width:100%;padding:0 0 max(24px,env(safe-area-inset-bottom))}
+  .landscape-viewing{position:sticky;top:0;z-index:5;width:100%;background:var(--bg)}
+  .landscape-stage.player-stage{border-radius:0;width:100%;height:auto;aspect-ratio:16/9}
+  .landscape-mobile-top{position:absolute;top:8px;left:8px;right:46px;display:flex;align-items:center;gap:8px;z-index:4;pointer-events:none}
+  .landscape-mobile-top .icon-button{pointer-events:auto;width:32px;height:32px;color:#fff}
+  .landscape-mobile-top>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;font-weight:650;color:#fff;text-shadow:0 1px 5px #0008}
+  .landscape-mobile-top svg{width:22px;height:22px}
+  .player-controls.landscape-controls{padding:7px 16px 10px}
+  .landscape-playback-heading{margin-bottom:1px}
+  .landscape-playback-heading strong{font-size:14px}
+  .landscape-controls .player-control-row>div{gap:2px}
+  .landscape-controls .player-control-row .icon-button{width:28px;height:28px}
+  .landscape-controls .player-control-row svg{width:18px;height:18px}
+  .landscape-details{width:100%;padding:13px 16px 0}
+  .landscape-title-row h1{font-size:20px;letter-spacing:-.3px}
+  .landscape-title-row>span{margin-top:4px;font-size:11px}
+  .landscape-synopsis{font-size:13px;line-height:1.55;margin-top:10px}
+  .landscape-episodes-heading{margin-top:22px}
+  .landscape-episodes-heading h2{font-size:15px}
+  .landscape-episode{min-height:46px;border-radius:9px}
+}
+@media(max-height:500px) and (orientation:landscape){
+  .landscape-content.wrap{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:16px;width:calc(100% - 24px);padding-top:12px}
+  .landscape-details{padding:0}.landscape-episodes{gap:5px}.landscape-episode{min-height:36px}
+  .landscape-controls .landscape-playback-heading{margin:0}
+}
+/* Player actions share the existing portrait player's icon, caption and round-button treatment. */
+
+/* Speed and sound stay together; playback is controlled directly on the video. */
+.player-audio-tools{display:flex;align-items:center;justify-content:flex-end;gap:10px}
+.player-speed-button{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:32px;padding:4px 2px;font-size:12px;line-height:1;color:inherit}
+.player-speed-button svg{width:20px;height:20px}
+.player-speed-button [data-player-speed-label]{min-width:25px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.player-stage video[role="button"]{cursor:pointer}
+.landscape-controls .player-audio-tools{gap:10px;color:var(--muted)}
+.landscape-controls .player-speed-button{font-size:11px;min-height:28px}
+.landscape-controls .player-speed-button svg{width:19px;height:19px}
+/* The share action aligns with Back and uses only the existing share icon. */
+.player-share-top{position:absolute;top:14px;right:14px;width:36px;height:36px;z-index:6;background:#0005;color:#fff}
+.player-share-top svg{width:22px;height:22px}
+@media(max-width:760px){.player-share-top{top:8px;right:8px;width:32px;height:32px}}

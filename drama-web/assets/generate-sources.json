@@ -1,0 +1,42 @@
+{
+  "reference": "apps/web/app/page.tsx: PORTRAIT_URLS, GenerateHub, GalleryScreen",
+  "portraits": [
+    {
+      "file": "assets/generate-portrait-0.jpg",
+      "source": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=600&q=80"
+    },
+    {
+      "file": "assets/generate-portrait-1.jpg",
+      "source": "https://images.unsplash.com/photo-1552699611-e2c208d5d9cf?w=600&q=80"
+    },
+    {
+      "file": "assets/generate-portrait-2.jpg",
+      "source": "https://images.unsplash.com/photo-1636153279424-cb5d1e00f5a2?w=600&q=80"
+    },
+    {
+      "file": "assets/generate-portrait-3.jpg",
+      "source": "https://images.unsplash.com/photo-1609505848912-b7c3b8b4beda?w=600&q=80"
+    },
+    {
+      "file": "assets/generate-portrait-4.jpg",
+      "source": "https://images.unsplash.com/photo-1616639943825-e0fbad20a3d3?w=600&q=80"
+    },
+    {
+      "file": "assets/generate-portrait-5.jpg",
+      "source": "https://images.unsplash.com/photo-1634983703546-0b3d4a2a829b?w=600&q=80"
+    },
+    {
+      "file": "assets/generate-portrait-6.jpg",
+      "source": "https://images.unsplash.com/photo-1658537641898-180c254c26fa?w=600&q=80"
+    },
+    {
+      "file": "assets/generate-portrait-7.jpg",
+      "source": "https://images.unsplash.com/photo-1601117830731-1a36c879f666?w=600&q=80"
+    }
+  ],
+  "note": "Original SOULOVE demo portrait previews. Interactive demo uses existing preview media, not generated or uploaded to a service.",
+  "video": {
+    "file": "assets/generate-preview.mp4",
+    "source": "apps/web/public/generate-demo/action-preview.mp4"
+  }
+}

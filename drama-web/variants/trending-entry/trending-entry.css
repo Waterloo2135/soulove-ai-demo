@@ -1,0 +1,89 @@
+/* Reuses project typography, brand CTA and the existing Remix/Iconfont icons. */
+.modal-backdrop.trending-entry-backdrop {
+  --trending-cover: none;
+  padding: 24px;
+  background: rgb(6 5 7 / 94%);
+  isolation: isolate;
+  overflow: clip;
+}
+.trending-entry-backdrop::before {
+  content: ''; position: absolute; inset: -48px; z-index: -1;
+  background-image: linear-gradient(rgb(9 6 9 / 78%), rgb(9 6 9 / 94%)), var(--trending-cover);
+  background-position: center; background-size: cover; filter: blur(28px);
+}
+.modal.trending-entry-modal {
+  position: relative; display: flex; flex-direction: column; align-items: center;
+  gap: 22px; width: min(100%, 600px); max-height: calc(100dvh - 48px);
+  padding: 56px 0 32px; border: 0; border-radius: 24px;
+  background: transparent; box-shadow: none; overflow: visible; animation: none;
+}
+.trending-entry-modal .modal-close {
+  position: absolute; z-index: 4; right: 8px; top: 0;
+  width: 36px; height: 36px; background: rgb(255 255 255 / 12%);
+  color: #fff;
+}
+.trending-entry-modal .modal-close svg { width: 25px; height: 25px; }
+.trending-entry-modal #modal-title { margin: 0; text-align: center; font-size: 28px; font-weight: 800; letter-spacing: -.6px; }
+.trending-entry-rail {
+  position: relative; display: flex; align-items: center; gap: 20px; flex-shrink: 0;
+  --trending-width: min(288px, calc((100dvh - 330px) * .75));
+  width: 100%; padding-inline: calc((100% - var(--trending-width)) / 2);
+  overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory;
+  scrollbar-width: none; overscroll-behavior-x: contain; touch-action: pan-x;
+  -webkit-overflow-scrolling: touch;
+}
+.trending-entry-rail::-webkit-scrollbar { display: none; }
+.trending-entry-slide {
+  position: relative; flex: 0 0 var(--trending-width); width: var(--trending-width);
+  scroll-snap-align: center; scroll-snap-stop: always; opacity: .6;
+  transition: opacity .18s ease;
+}
+.trending-entry-slide.is-active { opacity: 1; }
+.trending-entry-cover {
+  position: relative; display: block; width: 100%; aspect-ratio: 3 / 4;
+  border-radius: 20px; overflow: hidden; background: #1a1618;
+  user-select: none; -webkit-user-drag: none; cursor: pointer;
+}
+.trending-entry-cover:focus-visible { outline-offset: -4px; }
+.trending-entry-cover > img { width: 100%; height: 100%; object-fit: cover; }
+.trending-entry-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+.trending-entry-video.is-landscape { object-fit: cover; background: #070608; }
+.trending-entry-details { display: flex; flex-direction: column; align-items: center; gap: 14px; width: 100%; padding-inline: 24px; }
+.trending-entry-title { min-height: 24px; font-size: 20px; font-weight: 800; text-align: center; line-height: 1.25; }
+.trending-entry-watch.btn { width: min(100%, 260px); min-height: 50px; font-size: 18px; }
+.trending-entry-play { position: absolute; z-index: 2; inset: 0; margin: auto; height: 64px; width: 130px; border-radius: 12px; background: rgb(0 0 0 / 72%); display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 13px; font-weight: 700; }
+.trending-entry-play[hidden] { display: none; }
+@media (max-width: 760px) {
+  .modal-backdrop.trending-entry-backdrop { padding: 0; align-items: center; }
+  .modal.trending-entry-modal { position: static; width: 100%; max-height: 100dvh; gap: 24px; padding: 64px 0 36px; border-radius: 0; }
+  .trending-entry-modal .modal-close { top: max(18px, env(safe-area-inset-top)); right: 18px; width: 34px; height: 34px; }
+  .trending-entry-modal #modal-title { font-size: clamp(22px, 6.1vw, 28px); }
+  .trending-entry-rail { --trending-width: min(66vw, calc((100dvh - 258px) * .75), 320px); gap: 18px; }
+  .trending-entry-cover { border-radius: 18px; }
+  .trending-entry-title { font-size: 18px; }
+  .trending-entry-details { gap: 12px; }
+  .trending-entry-watch.btn { width: min(64vw, 260px); min-height: 48px; }
+}
+@media (max-height: 570px) {
+  .modal.trending-entry-modal { gap: 14px; padding-block: 48px 16px; }
+  .trending-entry-rail { --trending-width: min(60vw, calc((100dvh - 260px) * .75), 260px); }
+  .trending-entry-details { gap: 8px; }
+  .trending-entry-title { font-size: 16px; }
+  .trending-entry-watch.btn { min-height: 42px; font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .trending-entry-slide { transition: none; }
+}
+
+.trending-entry-modal #modal-title, .trending-entry-details { flex-shrink: 0; }
+.trending-entry-rail.is-dragging { scroll-snap-type: none; cursor: grabbing; }
+
+.trending-entry-muted {
+  position: absolute; z-index: 1; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  display: flex; align-items: center; justify-content: center;
+  width: 56px; height: 56px; border-radius: 50%;
+  background: rgb(0 0 0 / 55%); color: #fff; pointer-events: none;
+  border: 1px solid rgb(255 255 255 / 16%);
+}
+.trending-entry-muted svg { width: 28px; height: 28px; }
+.trending-entry-muted[hidden] { display: none; }

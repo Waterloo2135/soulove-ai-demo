@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Soulove Drama · 移动端预览</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b0d0d;color:#f4f2f1;font:14px 'Hanken Grotesk',Arial,sans-serif;min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr) 414px minmax(0,1fr);align-items:start;padding:28px 24px;gap:48px}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:2px solid #eb5c20;outline-offset:4px}.intro{max-width:240px;justify-self:end;align-self:start;margin-top:100px}.intro small{display:block;font-size:11px;letter-spacing:1.8px;color:#929997;margin-bottom:18px}.intro h1{font-size:29px;line-height:1.4;letter-spacing:-.6px;margin:0 0 20px}.intro h1 span{color:#eb5c20}.intro p{font-size:13px;color:#9da4a1;line-height:1.85;margin:0 0 12px}.intro a{display:inline-flex;color:#e5e8e6;text-decoration:none;border:1px solid #333a37;border-radius:10px;padding:10px 15px;margin-top:12px;font-size:12px}.preview{--screen-height:680px;display:flex;flex-direction:column;align-items:center;gap:12px;min-width:0}.device-space{width:414px;height:calc(var(--screen-height) + 24px);flex-shrink:0}.device{width:414px;height:100%;padding:11px;border:1px solid #383f3c;border-radius:32px;background:#121414;box-shadow:0 20px 70px #0005;overflow:hidden;}iframe{display:block;width:390px;height:var(--screen-height);border:0;border-radius:22px;background:#121414}.demo-controls{display:flex;align-items:flex-start;gap:12px;width:min(100%,414px);padding:9px 12px;min-height:86px;border:1px solid #303634;background:#161a18;border-radius:14px;box-shadow:0 6px 24px #0002}.control-heading{display:flex;align-items:center;justify-content:space-between;margin:0;flex-shrink:0;font-size:12px;color:#a0a8a4}.control-heading #member-status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.control-heading strong{color:#dce1de;font-size:12px;font-weight:600}.control-groups{flex:1;display:grid;gap:6px}.control-group{display:flex;align-items:center;gap:8px}.control-group>span{width:34px;flex-shrink:0;color:#929997;font-size:10px;font-weight:700}.membership-options{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#0e1210;border:1px solid #2d3430;padding:4px;border-radius:10px}.membership-options button{min-height:32px;border:1px solid transparent;border-radius:7px;background:none;color:#a8b0ac;font-size:13px;font-weight:600}.membership-options button[aria-pressed="true"]{background:#eb5c20;color:#fff;border-color:#eb5c20}.platform-options{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#0e1210;border:1px solid #2d3430;padding:4px;border-radius:10px}.platform-options button{min-height:32px;border:1px solid transparent;border-radius:7px;background:none;color:#a8b0ac;font-size:12px;font-weight:600}.platform-options button[aria-pressed="true"]{background:#eb5c20;color:#fff;border-color:#eb5c20}.membership-options button:disabled,.platform-options button:disabled{opacity:.5;cursor:wait}.caption{display:none;font-size:10px;letter-spacing:1px;color:#727c76;line-height:1.5;text-align:center}.preview-spacer{min-width:0}
+@media(max-width:1050px){body{display:flex;justify-content:center;padding:16px}.intro,.preview-spacer{display:none}.preview{width:min(100%,414px)}}
+@media(max-width:480px){body{padding:0;display:block;height:100dvh;min-height:0;overflow:hidden}.preview{display:flex;width:100%;height:100dvh;gap:0}.device-space{width:100%;height:auto;flex:1;min-height:0}.device{width:100%;height:100%;padding:0;border:0;border-radius:0;box-shadow:none;transform:none}iframe{width:100%;height:100%;border-radius:0}.demo-controls{display:flex;width:100%;border-radius:0;min-height:94px;border-width:1px 0 0;padding:10px 16px max(10px,env(safe-area-inset-bottom));flex-shrink:0;box-shadow:none}.control-heading{margin-bottom:0}.membership-options button{min-height:34px}.caption{display:none}}
+</style>
+</head>
+<body>
+<aside class="intro"><small>SOULOVE · PRODUCT DEMO</small><h1><span>Soulove</span> Drama<br>移动端交互预览</h1><p>短剧浏览、会员与 AI 创作，<br>在同一份 Demo 中直接体验。</p><p>使用手机下方的快捷菜单，<br>切换非会员 / 会员与 Android / iOS 教程状态。</p><a href="/" target="_blank" rel="noopener">打开 PC 预览 ↗</a></aside>
+<section class="preview" aria-label="移动端 Demo">
+<div class="device-space"><div class="device"><iframe src="./index.html" title="Soulove Drama 手机预览" allow="autoplay; fullscreen; clipboard-write"></iframe></div></div>
+<section class="demo-controls" aria-label="Demo 快捷菜单">
+<div class="control-heading"><strong>Demo 快捷菜单</strong><span id="member-status" role="status">正在连接…</span></div>
+<div class="control-groups">
+<div class="control-group"><span>会员</span><div class="membership-options" role="group" aria-label="选择会员状态"><button type="button" data-member="false" aria-pressed="false" disabled>非会员</button><button type="button" data-member="true" aria-pressed="false" disabled>会员</button></div></div>
+<div class="control-group"><span>教程</span><div class="platform-options" role="group" aria-label="选择教程平台"><button type="button" data-platform="android" aria-pressed="false" disabled>Android</button><button type="button" data-platform="ios" aria-pressed="false" disabled>iOS</button></div></div>
+</div>
+</section>
+<div class="caption">390 × 844 · MOBILE PREVIEW</div>
+</section><div class="preview-spacer"></div>
+<script src="preview-controls.js"></script>
+</body></html>

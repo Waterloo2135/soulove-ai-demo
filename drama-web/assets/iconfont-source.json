@@ -1,0 +1,359 @@
+{
+  "collection": {
+    "preview_image": null,
+    "preview_image_vertical": null,
+    "id": 50344,
+    "created_at": "2024-10-22T03:11:31.000Z",
+    "updated_at": "2024-10-24T09:36:28.000Z",
+    "name": "Remix icon",
+    "url": "",
+    "tag_ids": "4,5,20",
+    "description": "可免费商用，如帮助到各位，还请打赏一杯奶茶，非常感谢！！！",
+    "slug": "",
+    "has_secret": 0,
+    "create_user_id": 89260,
+    "cover_icon_id": null,
+    "icons_count": 1504,
+    "all_count": 1504,
+    "visits_count": 44267,
+    "likes_count": 80,
+    "favorite_count": 1960,
+    "download_count": 0,
+    "has_temp": 0,
+    "is_official": 0,
+    "is_colorful": 0,
+    "show": 1,
+    "recommend": 0,
+    "type": "icon",
+    "copyright": "opensource",
+    "license": "apache-2.0",
+    "opensource_url": "https://www.remixicon.cn/",
+    "source_file_type": "",
+    "show_source_file": null,
+    "fees": "",
+    "detail_markdown": null,
+    "detail_html": null,
+    "nid": null,
+    "is_variation": 0,
+    "style_name": null,
+    "family_name": null,
+    "font_language": null,
+    "license_description": null,
+    "instruction": null,
+    "sort": null
+  },
+  "icons": [
+    {
+      "key": "search",
+      "name": "search-line"
+    },
+    {
+      "key": "home",
+      "name": "home-4-line",
+      "id": 42192442
+    },
+    {
+      "key": "movie",
+      "name": "movie-2-line"
+    },
+    {
+      "key": "play",
+      "name": "play-line"
+    },
+    {
+      "key": "pause",
+      "name": "pause-line"
+    },
+    {
+      "key": "left",
+      "name": "arrow-left-line",
+      "id": 42191222
+    },
+    {
+      "key": "right",
+      "name": "arrow-right-s-line",
+      "id": 42191240
+    },
+    {
+      "key": "down",
+      "name": "arrow-down-s-line",
+      "id": 42191207
+    },
+    {
+      "key": "user",
+      "name": "user-3-line",
+      "id": 42227554
+    },
+    {
+      "key": "globe",
+      "name": "global-line"
+    },
+    {
+      "key": "heart",
+      "name": "heart-line",
+      "id": 42230775
+    },
+    {
+      "key": "share",
+      "name": "share-forward-line"
+    },
+    {
+      "key": "close",
+      "name": "close-line"
+    },
+    {
+      "key": "vip",
+      "name": "vip-crown-2-line",
+      "id": 42230126
+    },
+    {
+      "key": "gift",
+      "name": "gift-line",
+      "id": 42230013
+    },
+    {
+      "key": "history",
+      "name": "history-line"
+    },
+    {
+      "key": "volume",
+      "name": "volume-up-line"
+    },
+    {
+      "key": "mute",
+      "name": "volume-mute-line"
+    },
+    {
+      "key": "fullscreen",
+      "name": "fullscreen-line"
+    },
+    {
+      "key": "check",
+      "name": "check-line"
+    },
+    {
+      "key": "lock",
+      "name": "lock-line"
+    },
+    {
+      "key": "wallet",
+      "name": "wallet-3-line",
+      "id": 42230139
+    },
+    {
+      "key": "coin",
+      "name": "copper-coin-line",
+      "id": 42229953
+    },
+    {
+      "key": "menu",
+      "name": "menu-line"
+    },
+    {
+      "key": "support",
+      "name": "customer-service-2-line"
+    },
+    {
+      "key": "bookmark",
+      "name": "bookmark-line"
+    },
+    {
+      "key": "fire",
+      "name": "fire-line"
+    },
+    {
+      "key": "trophy",
+      "name": "trophy-line",
+      "id": 42230123
+    },
+    {
+      "key": "settings",
+      "name": "settings-3-line"
+    },
+    {
+      "key": "download",
+      "name": "download-2-line"
+    },
+    {
+      "key": "mail",
+      "name": "mail-line"
+    },
+    {
+      "key": "eye",
+      "name": "eye-line"
+    },
+    {
+      "key": "logout",
+      "name": "logout-box-r-line"
+    },
+    {
+      "key": "plus",
+      "name": "add-line"
+    },
+    {
+      "key": "grid",
+      "name": "apps-2-line"
+    },
+    {
+      "key": "spark",
+      "name": "sparkling-line"
+    }
+  ],
+  "modified": "Uniform currentColor including paths, line style, shared 20/24px sizes. Preserved original geometry.",
+  "upstream": {
+    "repository": "https://github.com/Remix-Design/RemixIcon",
+    "version": "v2.5.0",
+    "icons": {
+      "search": [
+        "System",
+        "search-line"
+      ],
+      "movie": [
+        "Media",
+        "movie-2-line"
+      ],
+      "play": [
+        "Media",
+        "play-line"
+      ],
+      "pause": [
+        "Media",
+        "pause-line"
+      ],
+      "globe": [
+        "Map",
+        "global-line"
+      ],
+      "share": [
+        "System",
+        "share-forward-line"
+      ],
+      "close": [
+        "System",
+        "close-line"
+      ],
+      "history": [
+        "System",
+        "history-line"
+      ],
+      "volume": [
+        "Media",
+        "volume-up-line"
+      ],
+      "mute": [
+        "Media",
+        "volume-mute-line"
+      ],
+      "fullscreen": [
+        "System",
+        "fullscreen-line"
+      ],
+      "check": [
+        "System",
+        "check-line"
+      ],
+      "lock": [
+        "System",
+        "lock-line"
+      ],
+      "menu": [
+        "System",
+        "menu-line"
+      ],
+      "support": [
+        "Business",
+        "customer-service-2-line"
+      ],
+      "bookmark": [
+        "Business",
+        "bookmark-line"
+      ],
+      "fire": [
+        "Weather",
+        "fire-line"
+      ],
+      "settings": [
+        "System",
+        "settings-3-line"
+      ],
+      "download": [
+        "System",
+        "download-2-line"
+      ],
+      "mail": [
+        "Business",
+        "mail-line"
+      ],
+      "eye": [
+        "System",
+        "eye-line"
+      ],
+      "logout": [
+        "System",
+        "logout-box-r-line"
+      ],
+      "plus": [
+        "System",
+        "add-line"
+      ],
+      "grid": [
+        "System",
+        "apps-2-line"
+      ],
+      "spark": [
+        "Weather",
+        "flashlight-line"
+      ]
+    }
+  },
+  "mobileUtilities": {
+    "reusedFrom": "apps/web/public/icons/drama-utilities.svg",
+    "install": {
+      "collection": 50344,
+      "id": 42197976,
+      "name": "install-line"
+    },
+    "support": {
+      "collection": 25353,
+      "id": 17102775,
+      "name": "customer-service-2-line"
+    },
+    "upstreamVersion": "Remix Icon v2.5.0",
+    "license": "Apache-2.0",
+    "modified": "No geometry changes; shared currentColor and sizing."
+  },
+  "generateModule": {
+    "collection": 50344,
+    "style": "Remix Icon line, currentColor, shared 20/24px sizing",
+    "license": "Apache-2.0",
+    "icons": [
+      {
+        "key": "image",
+        "name": "image-line",
+        "source": "https://raw.githubusercontent.com/Remix-Design/RemixIcon/v2.5.0/icons/Media/image-line.svg"
+      },
+      {
+        "key": "scissors",
+        "name": "scissors-line",
+        "source": "https://raw.githubusercontent.com/Remix-Design/RemixIcon/v2.5.0/icons/Design/scissors-line.svg"
+      },
+      {
+        "key": "group",
+        "name": "group-line",
+        "source": "https://raw.githubusercontent.com/Remix-Design/RemixIcon/v2.5.0/icons/User/group-line.svg"
+      }
+    ]
+  },
+  "playerControls": {
+    "style": "Existing Remix Icon line, currentColor, same visual sizing as Share / Episodes",
+    "license": "Apache-2.0",
+    "icons": [
+      {
+        "key": "speed",
+        "name": "speed-line",
+        "source": "https://raw.githubusercontent.com/Remix-Design/RemixIcon/v2.5.0/icons/Media/speed-line.svg",
+        "local": "player-speed-line.svg"
+      }
+    ]
+  }
+}
